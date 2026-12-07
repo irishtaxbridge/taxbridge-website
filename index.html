@@ -56,14 +56,19 @@
         </div>
     </header>
 
-    <section id="home" class="hero" style="--photo:url(images/hero-dublin.jpg)">
+    <section id="home" class="hero home-hero">
+        <div class="hero-slides" aria-hidden="true">
+            <span class="hero-slide" style="background-image:url(images/hero-dublin.jpg)"></span>
+            <span class="hero-slide" style="background-image:url(images/ireland-bunting.jpg)"></span>
+            <span class="hero-slide" style="background-image:url(images/cobh-cork.jpg)"></span>
+        </div>
         <div class="container hero-container">
             <div class="hero-content">
                 <span class="eyebrow">Tax Refund (Form 12) &middot; 2023 &ndash; 2026</span>
-                <h1>Work PAYE in Ireland? You could be owed tax back for <em>2023 to 2026</em></h1>
-                <p>Most PAYE workers never claim their rent, medical or work-from-home credits. We check your last four years, file your Form 12 with Revenue and get your money back.</p>
+                <h1>Work PAYE in Ireland? You could be owed <em>&euro;3,750 or more</em></h1>
+                <p>That&rsquo;s what one renter can claim in <strong>Rent Tax Credit</strong> for 2023&ndash;2026, before you add medical bills, working from home and job expenses. Most PAYE workers never claim a cent. We check all four years, file your Form 12 and get your money paid straight to your bank.</p>
                 <div class="hero-actions">
-                    <a href="#claim" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="form12.html#claim" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
                     <a href="#services" class="btn btn-ghost-light">All our services</a>
                 </div>
                 <ul class="hero-trust">
@@ -74,10 +79,11 @@
             </div>
             <div class="hero-form-container" id="claim">
                 <div class="hero-form-wrapper">
-                    <p class="form-card-eyebrow">Free Tax Refund (Form 12) check</p>
-                    <h2>See what you're owed</h2>
-                    <p>Takes 1 minute. No documents needed yet.</p>
-                    <form id="form12FormHero" class="hero-form f12-form" data-whatsapp="New Form 12 Refund Check (2023-2026) - TaxBridge Website">
+                    <p class="form-card-eyebrow">Free 1-minute refund check</p>
+                    <h2>How much is Revenue holding?</h2>
+                    <p>No documents needed yet. No refund, no fee.</p>
+                    <form id="form12FormHero" class="hero-form f12-form" data-sheet>
+                        <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="f12_firstHero">First name *</label>
@@ -94,28 +100,17 @@
                                 <input type="tel" id="f12_phoneHero" name="PhoneNumber_countrycode" required placeholder="08x xxx xxxx" maxlength="20" autocomplete="tel">
                             </div>
                             <div class="form-group">
-                                <label for="f12_emailHero">Email</label>
-                                <input type="email" id="f12_emailHero" name="Email" placeholder="your@email.com" maxlength="255" autocomplete="email">
+                                <label for="f12_emailHero">Email *</label>
+                                <input type="email" id="f12_emailHero" name="Email" required placeholder="your@email.com" maxlength="255" autocomplete="email">
                             </div>
                         </div>
-                        <fieldset class="form-group f12-fieldset" data-wa-label="Years to check" data-wa-required="Please choose at least one year.">
-                            <legend>Years to check *</legend>
+                        <fieldset class="form-group f12-fieldset" data-wa-label="Which tax year(s) would you like us to review?" data-wa-required="Please choose at least one year.">
+                            <legend>Which tax year(s) would you like us to review? *</legend>
                             <div class="chip-group">
-                                <label class="chip"><input type="checkbox" name="Years" value="2023" checked><span>2023</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2024" checked><span>2024</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2025" checked><span>2025</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2026" checked><span>2026</span></label>
-                            </div>
-                        </fieldset>
-                        <fieldset class="form-group f12-fieldset" data-wa-label="Paid for">
-                            <legend>In those years, did you pay for any of these?</legend>
-                            <div class="chip-group">
-                                <label class="chip"><input type="checkbox" name="Claims" value="Rent"><span>Rent</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Medical / dental"><span>Medical / dental</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Worked from home"><span>Worked from home</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Family support"><span>Family support</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Tuition fees"><span>Tuition fees</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Not sure"><span>Not sure</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2023"><span>2023</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2024"><span>2024</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2025"><span>2025</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2026"><span>2026</span></label>
                             </div>
                         </fieldset>
                         <div class="form-group">
@@ -123,11 +118,23 @@
                             <textarea id="f12_infoHero" name="MultiLine" rows="2" placeholder="Anything else you'd like us to know" maxlength="65535"></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary btn-submit">Check my refund</button>
-                        <p class="form-note"><i class="fa-brands fa-whatsapp"></i> Opens WhatsApp with your details ready to send. See our <a href="privacy.html">Privacy Policy</a>.</p>
+                        <p class="form-note"><i class="fa-solid fa-lock"></i> Your details are sent securely to the TaxBridge team. See our <a href="privacy.html">Privacy Policy</a>.</p>
                         <div class="form-message"></div>
                     </form>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section class="home-stats-wrap" aria-label="Why people choose TaxBridge">
+        <div class="container">
+            <div class="f12p-stats">
+                <div class="f12p-stat"><b>&euro;3,750</b><span>Rent Tax Credit you could claim per person for 2023&ndash;2026</span></div>
+                <div class="f12p-stat"><b>&euro;7,500</b><span>for a couple who rent and are taxed jointly</span></div>
+                <div class="f12p-stat"><b>20%</b><span>back on medical and non-routine dental bills</span></div>
+                <div class="f12p-stat"><b>&euro;0</b><span>up front. You only pay if we get you a refund</span></div>
+            </div>
+            <p class="home-stats-note">Maximum Rent Tax Credit: &euro;750 for 2023 and &euro;1,000 a year for 2024&ndash;2026. Every refund depends on your own circumstances.</p>
         </div>
     </section>
 
@@ -199,9 +206,32 @@
     </section>
 
 
+    <section class="home-how">
+        <div class="container home-how-grid">
+            <div class="home-how-media" data-reveal>
+                <img class="hm-main" src="images/meeting.jpg" alt="Two colleagues celebrating good news at a desk" loading="lazy">
+                <img class="hm-inset" src="images/tax-documents.jpg" alt="Tax documents ready for review" loading="lazy">
+                <div class="hm-badge"><i class="fa-solid fa-euro-sign"></i><div><b>No refund, no fee</b><span>on Form 12 claims</span></div></div>
+            </div>
+            <div class="home-how-text" data-reveal>
+                <span class="eyebrow">How it works</span>
+                <h2 class="section-title">Three simple steps to your refund</h2>
+                <ol class="home-steps">
+                    <li><span class="hs-num">01</span><div><h3>Send us your details</h3><p>Fill in the one-minute form. It comes straight to our team.</p></div></li>
+                    <li><span class="hs-num">02</span><div><h3>We check four years</h3><p>We review 2023 to 2026 and find every credit and relief you missed.</p></div></li>
+                    <li><span class="hs-num">03</span><div><h3>Revenue pays you</h3><p>We file your Form 12 and the refund goes straight to your bank account.</p></div></li>
+                </ol>
+                <div class="hero-actions home-how-actions">
+                    <a href="form12.html#claim" class="btn btn-primary">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="form12.html" class="btn">What can I claim?</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="about" class="about">
         <div class="container about-container">
-            <div class="about-media">
+            <div class="about-media" data-reveal>
                 <img class="photo-main" src="images/consultation.jpg" alt="A TaxBridge adviser meeting with a client" loading="lazy">
                 <div class="about-badge"><strong>No Refund, No Fee</strong><span>on retrospective claims</span></div>
                 <figure class="photo-inset">
@@ -209,7 +239,7 @@
                     <figcaption><i class="fa-solid fa-location-dot"></i> Proudly based in Ireland</figcaption>
                 </figure>
             </div>
-            <div class="about-text">
+            <div class="about-text" data-reveal>
                 <span class="eyebrow">About TaxBridge</span>
                 <h2 class="section-title">Irish tax, explained plainly and handled properly</h2>
                 <p>We are an Ireland-based tax consultancy dedicated to simplifying the complexities of the tax system.
@@ -380,6 +410,18 @@
     })();
     </script>
 
+    <section class="photo-band home-cta" style="--photo:url(images/handshake.jpg)">
+        <div class="container home-cta-inner" data-reveal>
+            <span class="eyebrow">Don't leave your money with Revenue</span>
+            <h2>Your refund could be <em>&euro;3,750 or more</em></h2>
+            <p>Rent, doctor and dentist bills, working from home and job expenses add up fast over four years. Find out what you're owed in one minute. No refund, no fee.</p>
+            <div class="hero-actions">
+                <a href="form12.html#claim" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://wa.me/353899777898" target="_blank" rel="noopener" class="btn btn-ghost-light"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
     <section id="contact" class="contact">
         <div class="container contact-container">
             <div class="contact-text">
@@ -503,9 +545,35 @@
         </div>
     </footer>
 
+    <script>
+    (function () {
+        var els = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || !els.length) return;
+        document.documentElement.classList.add('js-reveal');
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        els.forEach(function (el) {
+            var r = el.getBoundingClientRect();
+            if (r.top < window.innerHeight && r.bottom > 0) el.classList.add('is-in');
+            else io.observe(el);
+        });
+        // Safety net: never leave content hidden if the observer does not fire
+        [50, 400, 1500].forEach(function (ms) { setTimeout(function () {
+            els.forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('is-in'); });
+        }, ms); });
+        window.addEventListener('scroll', function () {
+            els.forEach(function (el) { if (!el.classList.contains('is-in') && el.getBoundingClientRect().top < window.innerHeight - 40) el.classList.add('is-in'); });
+        }, { passive: true });
+    })();
+    </script>
+
     <script src="search-index.js"></script>
     <script src="search.js"></script>
     <script src="script.js"></script>
+    <script src="chatbot.js"></script>
 </body>
 
 </html>

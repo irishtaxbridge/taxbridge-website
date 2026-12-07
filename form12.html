@@ -57,31 +57,31 @@
         </div>
     </header>
 
-    <section class="hero page-hero" style="--photo:url(images/form12.jpg)">
-        <div class="container">
+    <section class="hero f12p-hero" style="--photo:url(images/form12.jpg)">
+        <div class="container hero-container">
             <div class="hero-content">
-                <span class="eyebrow">Our services</span>
-                <h1>Tax Refund (Form 12)</h1>
-                <p>PAYE worker or pensioner? We check 2023, 2024, 2025 and 2026, claim every credit and relief you missed and get your money back from Revenue. No refund, no fee.</p>
-                <div class="hero-actions" style="justify-content:center">
-                    <a href="#claim" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-down"></i></a>
+                <span class="eyebrow">Tax Refund &middot; Form 12</span>
+                <h1>Get back <em>&euro;3,750 or more</em> from Revenue</h1>
+                <p>PAYE worker or pensioner? One renter can claim up to <strong>&euro;3,750</strong> in Rent Tax Credit for 2023&ndash;2026, and that&rsquo;s before medical bills, working from home and job expenses. We check all four years, claim every credit you missed and get your money paid straight to your bank.</p>
+                <div class="hero-actions">
+                    <a href="#claim" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
                     <a href="#what-we-claim" class="btn btn-ghost-light">What can I claim?</a>
                 </div>
+                <ul class="hero-trust">
+                    <li><i class="fa-solid fa-circle-check"></i> No refund, no fee</li>
+                    <li><i class="fa-solid fa-circle-check"></i> 4 years checked at once</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Takes 1 minute</li>
+                </ul>
             </div>
-        </div>
-    </section>
 
-    <section class="services">
-        <div class="container">
-            <div class="service-detail-content" style="max-width: 860px; margin: 0 auto;">
-                <figure class="detail-photo"><img src="images/form12.jpg" alt="Tax forms with a calculator and pen"></figure>
-                <span class="updated-note"><i class="fa-solid fa-rotate"></i> Updated for Budget 2027</span>
-
-                <div class="f12-inline-form f12-inline-form--top" id="claim">
-                    <p class="form-card-eyebrow">Free Form 12 refund check &middot; 2023 &ndash; 2026</p>
-                    <h3>See what you're owed</h3>
+            <div class="hero-form-container">
+                <div class="hero-form-wrapper f12p-form-card" id="claim">
+                    <span class="updated-note"><i class="fa-solid fa-rotate"></i> Updated for Budget 2027</span>
+                    <p class="form-card-eyebrow">Free refund check &middot; 2023 &ndash; 2026</p>
+                    <h2>How much is Revenue holding?</h2>
                     <p>Takes 1 minute. No documents needed yet. No refund, no fee.</p>
-                    <form id="form12FormPage" class="hero-form f12-form" data-whatsapp="New Form 12 Refund Check (2023-2026) - TaxBridge Website">
+                    <form id="form12FormPage" class="hero-form f12-form" data-sheet>
+                        <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="f12_firstPage">First name *</label>
@@ -98,107 +98,161 @@
                                 <input type="tel" id="f12_phonePage" name="PhoneNumber_countrycode" required placeholder="08x xxx xxxx" maxlength="20" autocomplete="tel">
                             </div>
                             <div class="form-group">
-                                <label for="f12_emailPage">Email</label>
-                                <input type="email" id="f12_emailPage" name="Email" placeholder="your@email.com" maxlength="255" autocomplete="email">
+                                <label for="f12_emailPage">Email *</label>
+                                <input type="email" id="f12_emailPage" name="Email" required placeholder="your@email.com" maxlength="255" autocomplete="email">
                             </div>
                         </div>
-                        <fieldset class="form-group f12-fieldset" data-wa-label="Years to check" data-wa-required="Please choose at least one year.">
-                            <legend>Years to check *</legend>
+                        <fieldset class="form-group f12-fieldset" data-wa-label="Which tax year(s) would you like us to review?" data-wa-required="Please choose at least one year.">
+                            <legend>Which tax year(s) would you like us to review? *</legend>
                             <div class="chip-group">
-                                <label class="chip"><input type="checkbox" name="Years" value="2023" checked><span>2023</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2024" checked><span>2024</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2025" checked><span>2025</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2026" checked><span>2026</span></label>
-                            </div>
-                        </fieldset>
-                        <fieldset class="form-group f12-fieldset" data-wa-label="Paid for">
-                            <legend>In those years, did you pay for any of these?</legend>
-                            <div class="chip-group">
-                                <label class="chip"><input type="checkbox" name="Claims" value="Rent"><span>Rent</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Medical / dental"><span>Medical / dental</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Worked from home"><span>Worked from home</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Family support"><span>Family support</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Tuition fees"><span>Tuition fees</span></label>
-                                <label class="chip"><input type="checkbox" name="Claims" value="Not sure"><span>Not sure</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2023"><span>2023</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2024"><span>2024</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2025"><span>2025</span></label>
+                                <label class="chip"><input type="checkbox" name="Years" value="2026"><span>2026</span></label>
                             </div>
                         </fieldset>
                         <div class="form-group">
                             <label for="f12_infoPage">Additional information (optional)</label>
                             <textarea id="f12_infoPage" name="MultiLine" rows="2" placeholder="Anything else you'd like us to know" maxlength="65535"></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-submit">Check my refund</button>
-                        <p class="form-note"><i class="fa-brands fa-whatsapp"></i> Opens WhatsApp with your details ready to send. See our <a href="privacy.html">Privacy Policy</a>.</p>
+                        <button type="submit" class="btn btn-primary btn-submit">Check my refund <i class="fa-solid fa-arrow-right"></i></button>
+                        <p class="form-note"><i class="fa-solid fa-lock"></i> Your details are sent securely to the TaxBridge team. See our <a href="privacy.html">Privacy Policy</a>.</p>
                         <div class="form-message"></div>
                     </form>
                 </div>
+            </div>
+        </div>
+    </section>
 
+    <section class="f12p-stats-wrap" aria-label="Refund highlights">
+        <div class="container">
+            <div class="f12p-stats">
+                <div class="f12p-stat"><b>&euro;3,750</b><span>Rent Tax Credit per person for 2023&ndash;2026</span></div>
+                <div class="f12p-stat"><b>20%</b><span>back on medical &amp; non-routine dental bills</span></div>
+                <div class="f12p-stat"><b>4 years</b><span>checked together in one go</span></div>
+                <div class="f12p-stat"><b>&euro;0</b><span>up front. You only pay if you get a refund</span></div>
+            </div>
+            <p class="home-stats-note">Maximum Rent Tax Credit: &euro;750 for 2023 and &euro;1,000 a year for 2024&ndash;2026. Every refund depends on your own circumstances.</p>
+        </div>
+    </section>
 
-<h2 class="section-title">What is Form 12?</h2>
-<p>Form 12 is the annual income tax return for PAYE employees and pensioners, including people with non-PAYE income
-of less than &euro;5,000 a year. Most PAYE workers assume their employer has everything covered, but many credits and
-reliefs are <strong>only granted if you claim them</strong>, so thousands of euro go unclaimed every year.</p>
+    <section class="f12p-section f12p-intro">
+        <div class="container f12p-intro-grid">
+            <figure class="f12p-intro-photo"><img src="images/tax-documents.jpg" alt="Tax documents ready for review" loading="lazy"></figure>
+            <div>
+                <span class="eyebrow">What is Form 12?</span>
+                <h2 class="section-title">Most PAYE workers are owed money and never claim a cent</h2>
+                <p>Form 12 is the annual income tax return for PAYE employees and pensioners, including people with non-PAYE income of less than &euro;5,000 a year.</p>
+                <p>Most people assume their employer has everything covered, but many credits and reliefs are <strong>only given if you claim them</strong>. That's why thousands of euro go unclaimed every year. We find them and claim them for you.</p>
+            </div>
+        </div>
+    </section>
 
-<h3 id="what-we-claim">What we can claim for you</h3>
-<p>If you paid for any of these between 2023 and 2026, you are probably owed money back. We claim them all for you. <strong>Tap any credit to see the full details.</strong></p>
-<div class="f12-claim-grid f12-claim-grid-2">
-  <div class="f12-claim f12-claim-btn" role="button" tabindex="0" data-credit="rent" aria-haspopup="dialog"><i class="fa-solid fa-house"></i><h4>Rent Tax Credit</h4><p>Paying rent on your home, or your child's college accommodation? Claim up to <strong>&euro;750 for 2023</strong> and <strong>&euro;1,000 for each of 2024, 2025 and 2026</strong>. Couples can claim double.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
-  <div class="f12-claim f12-claim-btn" role="button" tabindex="0" data-credit="medical" aria-haspopup="dialog"><i class="fa-solid fa-stethoscope"></i><h4>Medical &amp; dental expenses</h4><p>Get <strong>20% back</strong> on GP and consultant fees, prescriptions, physiotherapy, hospital bills and non-routine dental work such as crowns and root canals.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
-  <div class="f12-claim f12-claim-btn" role="button" tabindex="0" data-credit="remote" aria-haspopup="dialog"><i class="fa-solid fa-laptop-house"></i><h4>Remote working relief</h4><p>Worked from home? Claim <strong>30%</strong> of your electricity, heating and broadband costs for the days you worked at home.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
-  <div class="f12-claim f12-claim-btn" role="button" tabindex="0" data-credit="flatrate" aria-haspopup="dialog"><i class="fa-solid fa-user-nurse"></i><h4>Flat-rate job expenses</h4><p>Fixed yearly deductions for many jobs, including <strong>nurses, teachers, retail staff, healthcare workers and tradespeople</strong>.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
-  <div class="f12-claim f12-claim-btn" role="button" tabindex="0" data-credit="tuition" aria-haspopup="dialog"><i class="fa-solid fa-graduation-cap"></i><h4>Tuition fees</h4><p><strong>20% relief</strong> on qualifying college and third-level tuition fees, for yourself or someone you paid for.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
-  <div class="f12-claim f12-claim-btn" role="button" tabindex="0" data-credit="dependent" aria-haspopup="dialog"><i class="fa-solid fa-hand-holding-heart"></i><h4>Dependent Relative Tax Credit</h4><p>Supporting a relative who <strong>can't look after themselves due to age or illness</strong>, or a widowed parent or in-law? You can claim this credit for each relative you support.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
-</div>
+    <section class="f12p-section f12p-claims" id="what-we-claim">
+        <div class="container">
+            <div class="section-head center">
+                <span class="eyebrow">What can I claim?</span>
+                <h2 class="section-title">Six refunds people often miss</h2>
+                <p>If you paid for any of these between 2023 and 2026, you are probably owed money back. <strong>Tap a card to see the full details.</strong></p>
+            </div>
+            <div class="f12p-claim-grid">
+                <div class="f12-claim f12-claim-btn f12p-claim" role="button" tabindex="0" data-credit="rent" aria-haspopup="dialog"><div class="f12p-claim-top"><i class="fa-solid fa-house"></i><span class="f12p-tag">Up to &euro;1,000 / year</span></div><h4>Rent Tax Credit</h4><p>Paying rent on your home, or your child's college accommodation? Claim up to <strong>&euro;750 for 2023</strong> and <strong>&euro;1,000 for each of 2024, 2025 and 2026</strong>. Couples can claim double.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
+                <div class="f12-claim f12-claim-btn f12p-claim" role="button" tabindex="0" data-credit="medical" aria-haspopup="dialog"><div class="f12p-claim-top"><i class="fa-solid fa-stethoscope"></i><span class="f12p-tag">20% back</span></div><h4>Medical &amp; dental expenses</h4><p>Get <strong>20% back</strong> on GP and consultant fees, prescriptions, physiotherapy, hospital bills and non-routine dental work such as crowns and root canals.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
+                <div class="f12-claim f12-claim-btn f12p-claim" role="button" tabindex="0" data-credit="remote" aria-haspopup="dialog"><div class="f12p-claim-top"><i class="fa-solid fa-laptop-house"></i><span class="f12p-tag">30% of bills</span></div><h4>Remote working relief</h4><p>Worked from home? Claim <strong>30%</strong> of your electricity, heating and broadband costs for the days you worked at home.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
+                <div class="f12-claim f12-claim-btn f12p-claim" role="button" tabindex="0" data-credit="flatrate" aria-haspopup="dialog"><div class="f12p-claim-top"><i class="fa-solid fa-user-nurse"></i><span class="f12p-tag">No receipts needed</span></div><h4>Flat-rate job expenses</h4><p>Fixed yearly deductions for many jobs, including <strong>nurses, teachers, retail staff, healthcare workers and tradespeople</strong>.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
+                <div class="f12-claim f12-claim-btn f12p-claim" role="button" tabindex="0" data-credit="tuition" aria-haspopup="dialog"><div class="f12p-claim-top"><i class="fa-solid fa-graduation-cap"></i><span class="f12p-tag">20% relief</span></div><h4>Tuition fees</h4><p><strong>20% relief</strong> on qualifying college and third-level tuition fees, for yourself or someone you paid for.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
+                <div class="f12-claim f12-claim-btn f12p-claim" role="button" tabindex="0" data-credit="dependent" aria-haspopup="dialog"><div class="f12p-claim-top"><i class="fa-solid fa-hand-holding-heart"></i><span class="f12p-tag">Per relative</span></div><h4>Dependent Relative Tax Credit</h4><p>Supporting a relative who <strong>can't look after themselves due to age or illness</strong>, or a widowed parent or in-law? You can claim for each relative you support.</p><span class="f12-more">See full details <i class="fa-solid fa-arrow-right"></i></span></div>
+            </div>
+        </div>
+    </section>
 
-<h3>Which years? We check all four at once</h3>
-<p>You can only go back four years. Once a year's deadline passes, that refund is gone for good.</p>
-<div class="f12-year-grid">
-  <div class="f12-year"><b>2023</b><span>Claim by 31 Dec 2027</span></div>
-  <div class="f12-year"><b>2024</b><span>Claim by 31 Dec 2028</span></div>
-  <div class="f12-year"><b>2025</b><span>Claim by 31 Dec 2029</span></div>
-  <div class="f12-year"><b>2026</b><span>Claim from 1 Jan 2027</span></div>
-</div>
-
-<h3>How it works</h3>
-<div class="process-grid f12-steps">
-  <div class="process-step"><h4>Send your details</h4><p>Fill in the short form at the top of this page. It opens WhatsApp so you can send it to us in one tap.</p></div>
-  <div class="process-step"><h4>We check 2023 &ndash; 2026</h4><p>We go through your Revenue record and find every credit and relief you missed.</p></div>
-  <div class="process-step"><h4>Revenue pays you</h4><p>We file your Form 12 and the refund goes straight to your bank. No refund, no fee.</p></div>
-</div>
-
-<div class="budget-callout">
-  <span class="bc-label"><i class="fa-solid fa-landmark"></i> Budget 2027 update</span>
-  <h3>What changes for PAYE workers from 1 January 2027</h3>
-  <ul>
-    <li><strong>Personal and Employee (PAYE) tax credits</strong> each rise by &euro;125 to <strong>&euro;2,125</strong>.</li>
-    <li>The <strong>20% standard rate band</strong> rises by &euro;2,500 to <strong>&euro;46,500</strong> for a single person (&euro;55,500 for a married one-income couple).</li>
-    <li>The <strong>2% USC band</strong> now runs up to <strong>&euro;30,300</strong> (up from &euro;28,700).</li>
-    <li>The <strong>Rent Tax Credit</strong> rises to <strong>&euro;1,150</strong> per person (&euro;2,300 for a couple) for 2027 and 2028.</li>
-    <li>The <strong>Home Carer Tax Credit</strong> rises by &euro;100 to &euro;2,050.</li>
-  </ul>
-  <p class="bc-foot">The Government estimates a worker on &euro;50,000 will pay over &euro;700 less in income tax and USC in 2027. <a href="blog-budget-2027.html">Read our full Budget 2027 guide</a></p>
-</div>
-
-<div class="info-box warning">
-  <div class="info-box-title"><i class="fa-solid fa-hourglass-half"></i> Deadline: 31 December 2026</div>
-  <p>Claims for the <strong>2022</strong> tax year close on 31 December 2026. After that, any refund due for 2022 is lost for good. Contact us now if you have not yet reviewed 2022.</p>
-</div>
-
-<h3>Your questions: what can I claim?</h3>
-<div class="f12-faq-list">
-  <details><summary>Can I claim for rent?</summary><p>Yes, if you rented your home or paid rent for your child's student accommodation. The Rent Tax Credit is &euro;750 for 2023 and &euro;1,000 for 2024, 2025 and 2026 per person. Budget 2027 raises it to &euro;1,150 for 2027, which can be claimed from 1 January 2028. Your landlord must be registered with the RTB, or the accommodation must be approved student housing.</p></details>
-  <details><summary>Can I claim for doctor, dentist and pharmacy bills?</summary><p>Yes. You get 20% back on most medical costs not covered by insurance: GP and consultant visits, prescriptions, physiotherapy, hospital stays and non-routine dental work like crowns, root canals and orthodontics. Routine cleanings and fillings don't qualify.</p></details>
-  <details><summary>I worked from home. What can I claim?</summary><p>You can claim 30% of your electricity, heating and broadband bills, divided by the number of days you worked from home. Even a couple of days a week adds up over four years.</p></details>
-  <details><summary>Is there anything I can claim just for my job?</summary><p>Yes. Many jobs have a flat-rate expense that reduces your tax every year, with no receipts needed. Nurses, teachers, shop staff, healthcare workers, cleaners and tradespeople are just some examples. Tell us your job and we'll check.</p></details>
-  <details><summary>Can I claim college fees?</summary><p>Yes. You get 20% relief on qualifying third-level tuition fees, whether you paid for yourself, your child or another person.</p></details>
-  <details><summary>Who can file a Form 12?</summary><p>PAYE employees and pensioners in Ireland, including people with less than &euro;5,000 a year of other income, such as a small rental income.</p></details>
-  <details><summary>What does it cost?</summary><p>Nothing up front. We only charge a fee if we get you a refund, and we tell you the fee before we file anything.</p></details>
-</div>
-
-                <p class="source-note">Figures reflect Budget 2027 as announced on 6 October 2026. Most changes apply from 1 January 2027 and some are subject to the Finance Bill 2026. We will always confirm exactly what applies to you.</p>
-                <div class="f12-bottom-cta">
-                    <p>Ready to see what Revenue owes you? It only takes a minute.</p>
-                    <a href="#claim" class="btn btn-primary"><i class="fa-solid fa-arrow-up"></i> Claim my money back</a>
+    <section class="f12p-section f12p-years">
+        <div class="container">
+            <div class="section-head center">
+                <span class="eyebrow">Which years?</span>
+                <h2 class="section-title">Four years. One check.</h2>
+                <p>You can only go back four years. Once a year's deadline passes, that refund is gone for good.</p>
+            </div>
+            <div class="f12p-year-grid">
+                <div class="f12p-year"><span class="f12p-pill">Claim now</span><b>2023</b><span>Closes 31 Dec 2027</span></div>
+                <div class="f12p-year"><span class="f12p-pill">Claim now</span><b>2024</b><span>Closes 31 Dec 2028</span></div>
+                <div class="f12p-year"><span class="f12p-pill">Claim now</span><b>2025</b><span>Closes 31 Dec 2029</span></div>
+                <div class="f12p-year is-soon"><span class="f12p-pill">Opens soon</span><b>2026</b><span>Claim from 1 Jan 2027</span></div>
+            </div>
+            <div class="f12p-deadline">
+                <i class="fa-solid fa-hourglass-half"></i>
+                <div>
+                    <strong>Last chance for 2022: claims close on 31 December 2026<span class="f12p-days" data-f12-days></span>.</strong>
+                    <p>After that, any refund due for 2022 is lost for good. Contact us now if you have not yet reviewed 2022.</p>
                 </div>
+                <a href="https://wa.me/353899777898" target="_blank" rel="noopener" class="btn btn-gold"><i class="fa-brands fa-whatsapp"></i> Ask about 2022</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="f12p-section f12p-how">
+        <div class="container">
+            <div class="section-head center">
+                <span class="eyebrow">How it works</span>
+                <h2 class="section-title">Your refund in three simple steps</h2>
+            </div>
+            <div class="f12p-steps">
+                <div class="f12p-step"><span class="f12p-step-num">1</span><i class="fa-solid fa-paper-plane"></i><h4>Send your details</h4><p>Fill in the short form at the top of this page. It comes straight to our team.</p></div>
+                <div class="f12p-step"><span class="f12p-step-num">2</span><i class="fa-solid fa-magnifying-glass-dollar"></i><h4>We check 2023 &ndash; 2026</h4><p>We go through your Revenue record and find every credit and relief you missed.</p></div>
+                <div class="f12p-step"><span class="f12p-step-num">3</span><i class="fa-solid fa-building-columns"></i><h4>Revenue pays you</h4><p>We file your Form 12 and the refund goes straight to your bank. No refund, no fee.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="f12p-section f12p-budget">
+        <div class="container f12p-narrow">
+            <div class="budget-callout">
+              <span class="bc-label"><i class="fa-solid fa-landmark"></i> Budget 2027 update</span>
+              <h3>What changes for PAYE workers from 1 January 2027</h3>
+              <ul>
+                <li><strong>Personal and Employee (PAYE) tax credits</strong> each rise by &euro;125 to <strong>&euro;2,125</strong>.</li>
+                <li>The <strong>20% standard rate band</strong> rises by &euro;2,500 to <strong>&euro;46,500</strong> for a single person (&euro;55,500 for a married one-income couple).</li>
+                <li>The <strong>2% USC band</strong> now runs up to <strong>&euro;30,300</strong> (up from &euro;28,700).</li>
+                <li>The <strong>Rent Tax Credit</strong> rises to <strong>&euro;1,150</strong> per person (&euro;2,300 for a couple) for 2027 and 2028.</li>
+                <li>The <strong>Home Carer Tax Credit</strong> rises by &euro;100 to &euro;2,050.</li>
+              </ul>
+              <p class="bc-foot">The Government estimates a worker on &euro;50,000 will pay over &euro;700 less in income tax and USC in 2027. <a href="blog-budget-2027.html">Read our full Budget 2027 guide</a></p>
+            </div>
+            <p class="source-note">Figures reflect Budget 2027 as announced on 6 October 2026. Most changes apply from 1 January 2027 and some are subject to the Finance Bill 2026. We will always confirm exactly what applies to you.</p>
+        </div>
+    </section>
+
+    <section class="f12p-section f12p-faq">
+        <div class="container f12p-faq-grid">
+            <div class="f12p-faq-side">
+                <span class="eyebrow">Questions</span>
+                <h2 class="section-title">What can I claim?</h2>
+                <p>Not sure if something counts? Send us a quick message and we'll tell you.</p>
+                <div class="f12p-contact-card">
+                    <a href="https://wa.me/353899777898" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp us</a>
+                    <a href="tel:+353899777898"><i class="fa-solid fa-phone"></i> +353 89 977 7898</a>
+                </div>
+            </div>
+            <div class="f12-faq-list">
+              <details open><summary>Can I claim for rent?</summary><p>Yes, if you rented your home or paid rent for your child's student accommodation. The Rent Tax Credit is &euro;750 for 2023 and &euro;1,000 for 2024, 2025 and 2026 per person. Budget 2027 raises it to &euro;1,150 for 2027, which can be claimed from 1 January 2028. Your landlord must be registered with the RTB, or the accommodation must be approved student housing.</p></details>
+              <details><summary>Can I claim for doctor, dentist and pharmacy bills?</summary><p>Yes. You get 20% back on most medical costs not covered by insurance: GP and consultant visits, prescriptions, physiotherapy, hospital stays and non-routine dental work like crowns, root canals and orthodontics. Routine cleanings and fillings don't qualify.</p></details>
+              <details><summary>I worked from home. What can I claim?</summary><p>You can claim 30% of your electricity, heating and broadband bills, divided by the number of days you worked from home. Even a couple of days a week adds up over four years.</p></details>
+              <details><summary>Is there anything I can claim just for my job?</summary><p>Yes. Many jobs have a flat-rate expense that reduces your tax every year, with no receipts needed. Nurses, teachers, shop staff, healthcare workers, cleaners and tradespeople are just some examples. Tell us your job and we'll check.</p></details>
+              <details><summary>Can I claim college fees?</summary><p>Yes. You get 20% relief on qualifying third-level tuition fees, whether you paid for yourself, your child or another person.</p></details>
+              <details><summary>Who can file a Form 12?</summary><p>PAYE employees and pensioners in Ireland, including people with less than &euro;5,000 a year of other income, such as a small rental income.</p></details>
+              <details><summary>What does it cost?</summary><p>Nothing up front. We only charge a fee if we get you a refund, and we tell you the fee before we file anything.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <section class="photo-band f12p-final" style="--photo:url(images/handshake.jpg)">
+        <div class="container f12p-final-inner">
+            <span class="eyebrow">Don't leave your money with Revenue</span>
+            <h2>Your refund could be <em>&euro;3,750 or more</em></h2>
+            <p>Rent, doctor and dentist bills, working from home and job expenses add up fast over four years. Find out what you're owed in one minute. No refund, no fee.</p>
+            <div class="hero-actions">
+                <a href="#claim" class="btn btn-gold"><i class="fa-solid fa-arrow-up"></i> Check my refund</a>
+                <a href="https://wa.me/353899777898" target="_blank" rel="noopener" class="btn btn-ghost-light"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
             </div>
         </div>
     </section>
@@ -444,9 +498,22 @@ reliefs are <strong>only granted if you claim them</strong>, so thousands of eur
     })();
     </script>
 
+    <script>
+    (function () {
+        var el = document.querySelector('[data-f12-days]');
+        if (!el) return;
+        var end = new Date(2026, 11, 31, 23, 59, 59);
+        var days = Math.ceil((end - new Date()) / 86400000);
+        var box = el.closest('.f12p-deadline');
+        if (days < 0) { if (box) box.hidden = true; return; }
+        el.textContent = days <= 1 ? ' (last day!)' : ' (' + days + ' days left)';
+    })();
+    </script>
+
     <script src="search-index.js"></script>
     <script src="search.js"></script>
     <script src="script.js"></script>
+    <script src="chatbot.js"></script>
 </body>
 
 </html>
