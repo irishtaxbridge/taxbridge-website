@@ -5,17 +5,107 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Private client page: keep it out of search engines -->
   <meta name="robots" content="noindex, nofollow">
-  <title>Get in Touch | TaxBridge</title>
+  <title>Free Refund Check | TaxBridge</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
   <style>
-    html, body { margin: 0; height: 100%; overflow: hidden; }
-    iframe { position: absolute; top: 0; right: 0; bottom: 0; left: 0; border: 0; }
+    /* Light and dark themes come from theme.js and style.css (same switch as the rest of the site). */
+    body.lf { background: var(--bg); min-height: 100vh; display: flex; flex-direction: column; }
+    .lf-bar { background: var(--band); color: var(--band-ink); }
+    .lf-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
+    .lf-back, .lf-secure { font-size: 0.88rem; color: var(--band-body); display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .lf-back:hover { color: var(--band-ink); }
+    .lf-secure i { color: var(--band-accent); }
+    .lf-bar .tb-logo__mark { width: 46px; height: 37px; }
+    .lf-bar .tb-logo__rule { height: 30px; }
+    .lf-bar .tb-logo__name { font-size: 18px; }
+
+    .lf-main { flex: 1; padding: 44px 20px 56px; }
+    .lf-wrap { max-width: 680px; margin: 0 auto; }
+    .lf-head { text-align: center; margin-bottom: 26px; }
+    .lf-head .form-card-eyebrow { color: var(--accent); }
+    .lf-head h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); color: var(--ink); line-height: 1.15; margin: 6px 0 10px; }
+    .lf-head p { color: var(--body); margin: 0 auto; max-width: 520px; }
+    .lf-trust { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-size: 0.85rem; color: var(--body); }
+    .lf-trust li { display: inline-flex; align-items: center; gap: 6px; }
+    .lf-trust i { color: var(--accent); }
+
+    .lf-card { background: #FFFFFF; border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 26px 26px 12px; position: relative; overflow: hidden; }
+    .lf-card::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--brass), var(--band-accent), var(--green-2)); }
+    .lf-card iframe { display: block; width: 100%; border: 0; min-height: 460px; }
+    .lf-loading { text-align: center; color: #7A847E; font-size: 0.9rem; padding: 12px 0 0; }
+    .lf-right { display: inline-flex; align-items: center; gap: 14px; }
+
+    /* Dark mode: the page goes dark. The Tally form's own text is dark, so the form
+       sits on a soft cream panel to stay readable. */
+    :root[data-theme="dark"] .lf-card {
+      background: #F4EFE5;
+      border-color: rgba(244, 239, 229, 0.10);
+      box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+    }
+    :root[data-theme="dark"] .lf-bar { border-bottom: 1px solid var(--band-line); }
+    .lf-card iframe[src] + .lf-loading { display: none; }
+
+    .lf-foot { text-align: center; font-size: 0.8rem; color: var(--muted); margin-top: 18px; line-height: 1.6; }
+    .lf-foot a { color: var(--accent); text-decoration: underline; }
+
+    @media (max-width: 640px) {
+      .lf-secure span, .lf-back span { display: none; }
+      .lf-main { padding: 28px 14px 40px; }
+      .lf-card { padding: 20px 12px 8px; }
+    }
   </style>
 </head>
-<body>
-  <iframe id="tally-form"
-          data-tally-src="https://tally.so/r/jeQdV9?transparentBackground=1"
-          width="100%" height="100%" frameborder="0" marginheight="0" marginwidth="0"
-          title="TaxBridge Enquiry Form"></iframe>
+<body class="lf">
+
+  <header class="lf-bar">
+    <div class="container lf-bar-inner">
+      <a class="lf-back" href="index.html" aria-label="Back to the TaxBridge website"><i class="fa-solid fa-arrow-left"></i><span> Back to website</span></a>
+      <a class="tb-logo tb-logo--dark" href="index.html" aria-label="Tax Bridge home"><svg class="tb-logo__mark" viewBox="6 16 110 88" aria-hidden="true" focusable="false"><path class="tb-logo__cables" d="M29.74 71.09 L44.35 93 M37.14 52.54 L64.11 93 M48.4 37.08 L85.68 93 M62 25.72 L106.85 93" fill="none" stroke-width="4.6" stroke-linecap="round"/><path class="tb-logo__pylon" d="M19.5 97 Q23.8 40.5 69.1 19.3 L70.9 22.7 Q32.2 45.5 32.5 97 Z"/><rect class="tb-logo__deck" x="8" y="91" width="106" height="9" rx="4.5"/></svg><span class="tb-logo__rule" aria-hidden="true"></span><span class="tb-logo__name" aria-hidden="true"><span class="tb-logo__tax">TAX</span><span class="tb-logo__bridge">BRIDGE</span></span></a>
+      <div class="lf-right">
+        <span class="lf-secure"><i class="fa-solid fa-lock"></i><span> Secure form</span></span>
+        <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Switch to dark mode"><span class="tt-track"><i class="fa-solid fa-sun tt-sun" aria-hidden="true"></i><i class="fa-solid fa-moon tt-moon" aria-hidden="true"></i><span class="tt-knob"></span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="lf-main">
+    <div class="lf-wrap">
+      <div class="lf-head">
+        <p class="form-card-eyebrow">Free refund check &middot; 2023 &ndash; 2026</p>
+        <h1>How much is Revenue holding?</h1>
+        <p>Answer a few quick questions and we&rsquo;ll check every credit and relief you may have missed.</p>
+        <ul class="lf-trust">
+          <li><i class="fa-regular fa-clock"></i> About 1 minute</li>
+          <li><i class="fa-solid fa-file-circle-xmark"></i> No documents yet</li>
+          <li><i class="fa-solid fa-shield-halved"></i> No refund, no fee</li>
+        </ul>
+      </div>
+
+      <div class="lf-card">
+        <iframe id="tally-form"
+                data-tally-src="https://tally.so/embed/jeQdV9?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                width="100%" height="460" frameborder="0" marginheight="0" marginwidth="0"
+                title="TaxBridge free refund check"></iframe>
+        <p class="lf-loading">Loading the form&hellip;</p>
+        <noscript><p style="text-align:center;padding:16px 0"><a class="btn btn-primary" href="https://tally.so/r/jeQdV9">Open the refund check form</a></p></noscript>
+      </div>
+
+      <p class="lf-foot">
+        Please don&rsquo;t include your PPS number or bank details here; we&rsquo;ll arrange a secure way to collect them later.<br>
+        See our <a href="privacy.html">Privacy Policy</a>. Prefer to talk? <a href="https://wa.me/353899777898" target="_blank" rel="noopener">WhatsApp us</a>.
+      </p>
+    </div>
+  </main>
 
   <script>
     // Pass any link parameters (e.g. ?name=John%20Murphy) through to Tally hidden fields
@@ -28,5 +118,6 @@
   <script>
     var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}
   </script>
+  <script src="tally-thanks.js"></script>
 </body>
 </html>

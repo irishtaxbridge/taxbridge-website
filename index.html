@@ -62,82 +62,134 @@
             <span class="hero-slide" style="background-image:url(images/ireland-bunting.jpg)"></span>
             <span class="hero-slide" style="background-image:url(images/cobh-cork.jpg)"></span>
         </div>
-        <div class="container hero-container">
-            <div class="hero-content">
-                <span class="eyebrow">Tax Refund (Form 12) &middot; 2023 &ndash; 2026</span>
-                <h1>Work PAYE in Ireland? You could be owed <em>&euro;3,750 or more</em></h1>
-                <p>That&rsquo;s what one renter can claim in <strong>Rent Tax Credit</strong> for 2023&ndash;2026, before you add medical bills, working from home and job expenses. Most PAYE workers never claim a cent. We check all four years, file your Form 12 and get your money paid straight to your bank.</p>
-                <div class="hero-actions">
-                    <a href="form12.html#claim" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href="#services" class="btn btn-ghost-light">All our services</a>
+        <div class="container hx-grid">
+            <div class="hx-copy">
+                <span class="hx-pill"><span class="hx-dot"></span> Claims open for 2023 &ndash; 2026</span>
+                <h1>Get your tax <em>back.</em></h1>
+                <p class="hx-lead">PAYE in Ireland? We find what you&rsquo;re owed and claim it for you.</p>
+                <p class="hx-rotator">Claim for <span class="hx-word" id="hxWord">rent</span></p>
+                <div class="hx-highlight">
+                    <span class="hx-hl-icon"><i class="fa-solid fa-euro-sign"></i></span>
+                    <p>Our clients get a minimum of <strong>&euro;1,500 back</strong> for each year</p>
                 </div>
-                <ul class="hero-trust">
-                    <li><i class="fa-solid fa-shield-halved"></i> No Refund &ndash; No Fee</li>
-                    <li><i class="fa-solid fa-calendar-check"></i> 4 years checked</li>
-                    <li><i class="fa-solid fa-reply"></i> Reply within 1 business day</li>
-                </ul>
+                <div class="hx-actions">
+                    <a href="refund-check.html" class="btn btn-gold hx-cta">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="form12.html" class="btn btn-ghost-light">Know more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="hx-proof">
+                    <div class="hx-avatars" aria-hidden="true"><span>AM</span><span>CO</span><span>NB</span><span>ST</span></div>
+                    <div><span class="hx-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>Trusted by clients across Ireland</small></div>
+                </div>
             </div>
-            <div class="hero-form-container" id="claim">
-                <div class="hero-form-wrapper">
-                    <p class="form-card-eyebrow">Free 1-minute refund check</p>
-                    <h2>How much is Revenue holding?</h2>
-                    <p>No documents needed yet. No refund, no fee.</p>
-                    <form id="form12FormHero" class="hero-form f12-form" data-sheet>
-                        <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="f12_firstHero">First name *</label>
-                                <input type="text" id="f12_firstHero" name="Name_First" required placeholder="First name" maxlength="255" autocomplete="given-name">
-                            </div>
-                            <div class="form-group">
-                                <label for="f12_lastHero">Last name *</label>
-                                <input type="text" id="f12_lastHero" name="Name_Last" required placeholder="Last name" maxlength="255" autocomplete="family-name">
-                            </div>
+
+            <div class="hx-visual">
+                <div class="hx-card hx-est" id="hxEst">
+                    <div class="hx-card-top">
+                        <span><i class="fa-solid fa-calculator"></i> Quick refund estimate</span>
+                        <span class="hx-status">Free</span>
+                    </div>
+
+                    <p class="hx-q">1. Tap what applies to you</p>
+                    <div class="hx-chips" id="hxItems">
+                        <button type="button" class="hx-chip" aria-pressed="true" data-key="rent"><i class="fa-solid fa-house"></i> I rent</button>
+                        <button type="button" class="hx-chip" aria-pressed="true" data-key="med"><i class="fa-solid fa-stethoscope"></i> Medical / dental</button>
+                        <button type="button" class="hx-chip" aria-pressed="false" data-key="wfh"><i class="fa-solid fa-laptop-house"></i> Work from home</button>
+                        <button type="button" class="hx-chip" aria-pressed="false" data-key="fees"><i class="fa-solid fa-graduation-cap"></i> Tuition fees</button>
+                        <button type="button" class="hx-chip" aria-pressed="false" data-key="job"><i class="fa-solid fa-briefcase"></i> Job expenses</button>
+                        <button type="button" class="hx-chip" aria-pressed="false" data-key="family"><i class="fa-solid fa-people-roof"></i> Family support</button>
+                    </div>
+
+                    <p class="hx-q">2. Years to check</p>
+                    <div class="hx-chips hx-years" id="hxYears">
+                        <button type="button" class="hx-chip" aria-pressed="true" data-yr="2023">2023</button>
+                        <button type="button" class="hx-chip" aria-pressed="true" data-yr="2024">2024</button>
+                        <button type="button" class="hx-chip" aria-pressed="true" data-yr="2025">2025</button>
+                        <button type="button" class="hx-chip" aria-pressed="true" data-yr="2026">2026</button>
+                    </div>
+
+                    <div class="hx-result">
+                        <div>
+                            <small>You could be owed about</small>
+                            <div class="hx-amount" aria-live="polite">&euro;<span id="hxCount">4,550</span></div>
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="f12_phoneHero">Phone *</label>
-                                <input type="tel" id="f12_phoneHero" name="PhoneNumber_countrycode" required placeholder="08x xxx xxxx" maxlength="20" autocomplete="tel">
-                            </div>
-                            <div class="form-group">
-                                <label for="f12_emailHero">Email *</label>
-                                <input type="email" id="f12_emailHero" name="Email" required placeholder="your@email.com" maxlength="255" autocomplete="email">
-                            </div>
-                        </div>
-                        <fieldset class="form-group f12-fieldset" data-wa-label="Which tax year(s) would you like us to review?" data-wa-required="Please choose at least one year.">
-                            <legend>Which tax year(s) would you like us to review? *</legend>
-                            <div class="chip-group">
-                                <label class="chip"><input type="checkbox" name="Years" value="2023"><span>2023</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2024"><span>2024</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2025"><span>2025</span></label>
-                                <label class="chip"><input type="checkbox" name="Years" value="2026"><span>2026</span></label>
-                            </div>
-                        </fieldset>
-                        <div class="form-group">
-                            <label for="f12_infoHero">Additional information (optional)</label>
-                            <textarea id="f12_infoHero" name="MultiLine" rows="2" placeholder="Anything else you'd like us to know" maxlength="65535"></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-submit">Check my refund</button>
-                        <p class="form-note"><i class="fa-solid fa-lock"></i> Your details are sent securely to the TaxBridge team. See our <a href="privacy.html">Privacy Policy</a>.</p>
-                        <div class="form-message"></div>
-                    </form>
+                        <a href="refund-check.html" class="btn btn-gold hx-claim">Claim it <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <p class="hx-sub">Rough guide only. Your real refund depends on your circumstances.</p>
                 </div>
+                <div class="hx-float hx-f1" aria-hidden="true"><i class="fa-solid fa-building-columns"></i> Paid to your bank</div>
+                <div class="hx-float hx-f2" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i> No refund, no fee</div>
             </div>
         </div>
     </section>
+
+    <script>
+    (function () {
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        // Rotating "Claim for ..." word
+        var words = ['rent', 'medical bills', 'working from home', 'tuition fees', 'job expenses'];
+        var w = document.getElementById('hxWord'), i = 0;
+        if (w && !reduce) setInterval(function () {
+            w.classList.add('out');
+            setTimeout(function () { i = (i + 1) % words.length; w.textContent = words[i]; w.classList.remove('out'); }, 300);
+        }, 2400);
+        // Interactive refund estimator (rough per-year guide figures)
+        var est = document.getElementById('hxEst');
+        var c = document.getElementById('hxCount');
+        if (est && c) {
+            var PER_YEAR = {
+                rent: function (y) { return y === 2023 ? 750 : 1000; }, // Rent Tax Credit max
+                med:  function () { return 200; },  // 20% relief on ~€1,000 of bills
+                wfh:  function () { return 120; },  // remote working relief
+                fees: function () { return 800; },  // tuition fees relief
+                job:  function () { return 100; },  // flat-rate job expenses
+                family: function (y) { return y === 2026 ? 1220 : 980; } // family support
+            };
+            var shown = 0, raf = null;
+            var animateTo = function (target) {
+                if (raf) cancelAnimationFrame(raf);
+                if (reduce) { shown = target; c.textContent = target.toLocaleString('en-IE'); return; }
+                var from = shown, start = null;
+                var tick = function (t) {
+                    if (!start) start = t;
+                    var p = Math.min((t - start) / 700, 1), e = 1 - Math.pow(1 - p, 3);
+                    shown = Math.round(from + (target - from) * e);
+                    c.textContent = shown.toLocaleString('en-IE');
+                    if (p < 1) raf = requestAnimationFrame(tick);
+                };
+                raf = requestAnimationFrame(tick);
+            };
+            var calc = function () {
+                var items = est.querySelectorAll('#hxItems [aria-pressed="true"]');
+                var years = est.querySelectorAll('#hxYears [aria-pressed="true"]');
+                var total = 0;
+                items.forEach(function (it) {
+                    years.forEach(function (yr) { total += PER_YEAR[it.dataset.key](+yr.dataset.yr); });
+                });
+                est.classList.toggle('is-empty', total === 0);
+                animateTo(total);
+            };
+            est.addEventListener('click', function (e) {
+                var b = e.target.closest('.hx-chip');
+                if (!b) return;
+                b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+                calc();
+            });
+            setTimeout(calc, 400);
+        }
+    })();
+    </script>
 
     <section class="home-stats-wrap" aria-label="Why people choose TaxBridge">
         <div class="container">
             <div class="f12p-stats">
-                <div class="f12p-stat"><b>&euro;3,750</b><span>Rent Tax Credit you could claim per person for 2023&ndash;2026</span></div>
-                <div class="f12p-stat"><b>&euro;7,500</b><span>for a couple who rent and are taxed jointly</span></div>
-                <div class="f12p-stat"><b>20%</b><span>back on medical and non-routine dental bills</span></div>
-                <div class="f12p-stat"><b>&euro;0</b><span>up front. You only pay if we get you a refund</span></div>
+                <div class="f12p-stat"><b>&euro;3,750</b><span>Rent credit per person</span></div>
+                <div class="f12p-stat"><b>&euro;1,500+</b><span>Back per year for our clients</span></div>
+                <div class="f12p-stat"><b>20%</b><span>Back on medical bills</span></div>
+                <div class="f12p-stat"><b>&euro;0</b><span>Up front. No refund, no fee</span></div>
             </div>
-            <p class="home-stats-note">Maximum Rent Tax Credit: &euro;750 for 2023 and &euro;1,000 a year for 2024&ndash;2026. Every refund depends on your own circumstances.</p>
+            <p class="home-stats-note">Rent Tax Credit max: &euro;750 (2023), &euro;1,000 a year (2024&ndash;2026). Refunds depend on your circumstances.</p>
         </div>
     </section>
-
     <section id="services" class="services">
         <div class="container">
             <div class="section-head center">
@@ -222,7 +274,7 @@
                     <li><span class="hs-num">03</span><div><h3>Revenue pays you</h3><p>We file your Form 12 and the refund goes straight to your bank account.</p></div></li>
                 </ol>
                 <div class="hero-actions home-how-actions">
-                    <a href="form12.html#claim" class="btn btn-primary">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="refund-check.html" class="btn btn-primary">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
                     <a href="form12.html" class="btn">What can I claim?</a>
                 </div>
             </div>
@@ -416,7 +468,7 @@
             <h2>Your refund could be <em>&euro;3,750 or more</em></h2>
             <p>Rent, doctor and dentist bills, working from home and job expenses add up fast over four years. Find out what you're owed in one minute. No refund, no fee.</p>
             <div class="hero-actions">
-                <a href="form12.html#claim" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="refund-check.html" class="btn btn-gold">Check my refund <i class="fa-solid fa-arrow-right"></i></a>
                 <a href="https://wa.me/353899777898" target="_blank" rel="noopener" class="btn btn-ghost-light"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
             </div>
         </div>

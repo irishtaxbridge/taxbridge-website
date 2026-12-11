@@ -30,7 +30,7 @@
         {
             id: 'form12',
             keys: ['form 12', 'form12', 'tax refund', 'refund', 'owed', 'money back', 'claim back', 'paye'],
-            a: 'A <strong>Form 12</strong> is the annual tax return for PAYE employees and pensioners in Ireland. Most PAYE workers are owed money from credits they never claimed, like rent, medical bills, working from home and job expenses.<br><br>We check <strong>2023 to 2026</strong>, claim everything you missed and the refund goes straight to your bank. <strong>No refund, no fee.</strong><br><br><a href="form12.html#claim">Start your free refund check →</a>'
+            a: 'A <strong>Form 12</strong> is the annual tax return for PAYE employees and pensioners in Ireland. Most PAYE workers are owed money from credits they never claimed, like rent, medical bills, working from home and job expenses.<br><br>We check <strong>2023 to 2026</strong>, claim everything you missed and the refund goes straight to your bank. <strong>No refund, no fee.</strong><br><br><a href="refund-check.html">Start your free refund check →</a>'
         },
         {
             id: 'fee',
@@ -82,7 +82,7 @@
             id: 'how',
             weight: 0.2,
             keys: ['how does it work', 'how do i start', 'process', 'steps', 'get started', 'sign up', 'apply', 'how to claim', 'how do i claim'],
-            a: 'It\'s three simple steps:<br><strong>1.</strong> Send us your details using the short form (it opens WhatsApp so you can send it in one tap).<br><strong>2.</strong> We check 2023 to 2026 and find every credit and relief you missed.<br><strong>3.</strong> We file your Form 12 and Revenue pays the refund straight into your bank.<br><br><a href="form12.html#claim">Start your free check →</a>'
+            a: 'It\'s three simple steps:<br><strong>1.</strong> Fill in our short, secure online form. It takes about a minute.<br><strong>2.</strong> We check 2023 to 2026 and find every credit and relief you missed.<br><strong>3.</strong> We file your Form 12 and Revenue pays the refund straight into your bank.<br><br><a href="refund-check.html">Start your free check →</a>'
         },
         {
             id: 'docs',
